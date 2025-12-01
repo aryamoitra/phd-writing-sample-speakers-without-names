@@ -1,0 +1,27 @@
+[ {
+  "id" : "ep000366-concord",
+  "name" : "Concord",
+  "isGroup" : false,
+  "gender" : "FEMALE",
+  "numOfScenes" : 2,
+  "numOfSpeechActs" : 4,
+  "numOfWords" : 135,
+  "degree" : 1,
+  "weightedDegree" : 2,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.7071067811865476
+}, {
+  "id" : "ep000366-genius",
+  "name" : "Genius",
+  "isGroup" : false,
+  "gender" : "MALE",
+  "numOfScenes" : 2,
+  "numOfSpeechActs" : 3,
+  "numOfWords" : 83,
+  "degree" : 1,
+  "weightedDegree" : 2,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.7071067811865476
+} ]

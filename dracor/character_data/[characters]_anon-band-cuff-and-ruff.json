@@ -1,0 +1,40 @@
+[ {
+  "id" : "ep000081-band",
+  "name" : "Band",
+  "isGroup" : false,
+  "gender" : "MALE",
+  "numOfScenes" : 1,
+  "numOfSpeechActs" : 22,
+  "numOfWords" : 315,
+  "degree" : 2,
+  "weightedDegree" : 2,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.5773502691896258
+}, {
+  "id" : "ep000081-cuffe",
+  "name" : "Cuffe",
+  "isGroup" : false,
+  "gender" : "MALE",
+  "numOfScenes" : 1,
+  "numOfSpeechActs" : 30,
+  "numOfWords" : 917,
+  "degree" : 2,
+  "weightedDegree" : 2,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.5773502691896258
+}, {
+  "id" : "ep000081-ruff",
+  "name" : "Ruff",
+  "isGroup" : false,
+  "gender" : "MALE",
+  "numOfScenes" : 1,
+  "numOfSpeechActs" : 25,
+  "numOfWords" : 394,
+  "degree" : 2,
+  "weightedDegree" : 2,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.5773502691896258
+} ]

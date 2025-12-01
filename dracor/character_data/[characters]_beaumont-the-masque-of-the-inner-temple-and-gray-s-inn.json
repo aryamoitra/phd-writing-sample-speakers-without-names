@@ -1,0 +1,27 @@
+[ {
+  "id" : "ep000124-mercury",
+  "name" : "Mercury",
+  "isGroup" : false,
+  "gender" : "MALE",
+  "numOfScenes" : 1,
+  "numOfSpeechActs" : 9,
+  "numOfWords" : 642,
+  "degree" : 1,
+  "weightedDegree" : 1,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.7071067811865476
+}, {
+  "id" : "ep000124-iris",
+  "name" : "Iris",
+  "isGroup" : false,
+  "gender" : "FEMALE",
+  "numOfScenes" : 1,
+  "numOfSpeechActs" : 8,
+  "numOfWords" : 416,
+  "degree" : 1,
+  "weightedDegree" : 1,
+  "closeness" : 1,
+  "betweenness" : 0,
+  "eigenvector" : 0.7071067811865476
+} ]
